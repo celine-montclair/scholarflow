@@ -8,6 +8,11 @@ public class HomeController {
 
     @GetMapping("/")
     public String home() {
-        return "ScholarFlow API está funcionando ";
+        return "ScholarFlow API está funcionando";
+    }
+
+    @GetMapping("/teste")
+    public String teste() {
+        return "rota protegida funcionando";
     }
 }

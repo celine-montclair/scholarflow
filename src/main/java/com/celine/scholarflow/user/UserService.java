@@ -1,11 +1,10 @@
 package com.celine.scholarflow.user;
 
+import com.celine.scholarflow.enums.Role;
 import com.celine.scholarflow.user.dto.CreateUserRequest;
 import com.celine.scholarflow.user.dto.UserResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
-import java.util.UUID;
-
 
 import java.time.LocalDateTime;
 
@@ -21,7 +20,7 @@ public class UserService {
                 .name(request.name())
                 .email(request.email())
                 .password(request.password())
-                .role(UserRole.USER)
+                .role(Role.CANDIDATE)
                 .createdAt(LocalDateTime.now())
                 .build();
 

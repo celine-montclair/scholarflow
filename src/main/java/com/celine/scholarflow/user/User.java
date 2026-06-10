@@ -1,5 +1,6 @@
 package com.celine.scholarflow.user;
 
+import com.celine.scholarflow.enums.Role;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -27,7 +28,7 @@ public class User {
     private String password;
 
     @Enumerated(EnumType.STRING)
-    private UserRole role;
+    private Role role;
 
     private LocalDateTime createdAt;
 }
